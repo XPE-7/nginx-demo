@@ -11,14 +11,14 @@ pipeline {
 
         stage('Tag') {
             steps {
-                sh 'docker tag nginx-demo YOUR_DOCKERHUB_USERNAME/nginx-demo'
+                sh 'docker tag nginx-demo richang9125/nginx-demo'
             }
         }
 
         stage('Push') {
             steps {
-                sh 'docker login -u YOUR_DOCKERHUB_USERNAME -p YOUR_DOCKERHUB_PASSWORD'
-                sh 'docker push YOUR_DOCKERHUB_USERNAME/nginx-demo'
+                sh 'docker login -u richang9125 -p YOUR_DOCKERHUB_PASSWORD'
+                sh 'docker push richang9125/nginx-demo'
             }
         }
 
