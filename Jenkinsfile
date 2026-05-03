@@ -17,7 +17,7 @@ pipeline {
 
         stage('Push') {
             steps {
-                sh 'docker login -u richang9125 -p YOUR_DOCKERHUB_PASSWORD'
+                sh 'docker login -u richang9125 -p Omh@00108'
                 sh 'docker push richang9125/nginx-demo'
             }
         }
